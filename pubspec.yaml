@@ -1,0 +1,4 @@
+name: itm_flutter_assignment_2_dart
+description: Solutions for the 25 ITM Flutter Assignment 2 Dart collections questions.
+environment:
+  sdk: '>=3.0.0 <4.0.0'
